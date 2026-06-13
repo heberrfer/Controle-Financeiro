@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Frequência e Faltas",
+  "description": "Análise inteligente de frequência de alunos, com alertas de risco (25% limite de faltas), cálculo de aulas restantes, sazonalidade e cruzamento com desempenho acadêmico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
